@@ -1,0 +1,38 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+.cursor/
+
+# Models (download via download_models.py)
+models/buffalo_sc/
+models/*.zip
+
+# Large local data (not committed)
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+videos/*.mkv
+
+# Generated outputs
+outputs/**/*
+!outputs/.gitkeep
+!outputs/README.md
+
+# Face crops and clips are regenerated
+outputs/annotated_clips/
+outputs/face_crops/
+
+# Debug / session notes (optional local only)
+SESSION_HANDOFF.md
+outputs/RUN_SUMMARY.md
